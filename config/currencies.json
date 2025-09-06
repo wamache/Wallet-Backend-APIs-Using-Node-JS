@@ -1,0 +1,35 @@
+[
+    { "code": "USD", "name": "US Dollar" },
+    { "code": "EUR", "name": "Euro" },
+    { "code": "GBP", "name": "British Pound" },
+    { "code": "JPY", "name": "Japanese Yen" },
+    { "code": "CNY", "name": "Chinese Yuan" },
+    { "code": "INR", "name": "Indian Rupee" },
+    { "code": "NGN", "name": "Nigerian Naira" },
+    { "code": "KES", "name": "Kenyan Shilling" },
+    { "code": "ZAR", "name": "South African Rand" },
+    { "code": "CAD", "name": "Canadian Dollar" },
+    { "code": "AUD", "name": "Australian Dollar" },
+    { "code": "NZD", "name": "New Zealand Dollar" },
+    { "code": "CHF", "name": "Swiss Franc" },
+    { "code": "SGD", "name": "Singapore Dollar" },
+    { "code": "BRL", "name": "Brazilian Real" },
+    { "code": "SEK", "name": "Swedish Krona" },
+    { "code": "NOK", "name": "Norwegian Krone" },
+    { "code": "DKK", "name": "Danish Krone" },
+    { "code": "RUB", "name": "Russian Ruble" },
+    { "code": "TRY", "name": "Turkish Lira" },
+  
+    
+    { "code": "BTC", "name": "Bitcoin" },
+    { "code": "ETH", "name": "Ethereum" },
+    { "code": "USDT", "name": "Tether" },
+    { "code": "USDC", "name": "USD Coin" },
+    { "code": "BNB", "name": "Binance Coin" },
+    { "code": "XRP", "name": "Ripple" },
+    { "code": "ADA", "name": "Cardano" },
+    { "code": "SOL", "name": "Solana" },
+    { "code": "DOGE", "name": "Dogecoin" },
+    { "code": "MATIC", "name": "Polygon" }
+  ]
+  
