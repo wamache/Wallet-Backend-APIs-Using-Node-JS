@@ -1,5 +1,6 @@
 const { DataTypes } = require('sequelize');
-const { sequelize } = require('../config/database'); // Adjust path
+const sequelize = require('../config/database'); // no destructuring here
+// const { sequelize } = require('../config/database'); // Adjust path
 const bcrypt = require('bcryptjs');
 
 const User = sequelize.define('User', {

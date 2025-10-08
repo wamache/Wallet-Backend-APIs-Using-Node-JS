@@ -1,5 +1,5 @@
 const express = require('express');
-const { sequelize } = require('./config/database'); // <-- destructure here
+const  sequelize  = require('./config/database'); // <-- destructure here
 const userRoutes = require('./routes/userRoutes');
 const walletRoutes = require('./routes/walletRoutes');
 const setupSwagger = require('./config/swagger');
