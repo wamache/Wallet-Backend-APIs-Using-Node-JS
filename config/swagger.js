@@ -13,7 +13,8 @@ const options = {
     },
     servers: [
       {
-        url: 'http://localhost:3000',
+        url: 'https://wallet-backend-apis-using-node-js.onrender.com/' ,
+        // 'http://localhost:3000',
       },
     ],
     components: {

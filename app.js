@@ -4,6 +4,7 @@ const userRoutes = require('./routes/userRoutes');
 const walletRoutes = require('./routes/walletRoutes');
 const setupSwagger = require('./config/swagger');
 
+
 const app = express();
 app.use(express.json());
 
